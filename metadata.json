@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "antigen",
+  "version": "0.1.0",
+  "summary": "ReqPack wrapper plugin for Antigen bundles",
+  "description": "Thin ReqPack wrapper bundle for managing Antigen zsh plugin bundle clones in a shared cache",
+  "license": "MIT"
+}
